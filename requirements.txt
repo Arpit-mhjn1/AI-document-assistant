@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+chromadb
+pypdf
+python-dotenv
+requests
+numpy<2
+sentence-transformers==3.0.1
+transformers==4.44.2
+ollama
+langchain-text-splitters

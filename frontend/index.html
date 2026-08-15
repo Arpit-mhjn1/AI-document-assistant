@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Document Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div>
+                <h1>AI Document Assistant</h1>
+                <p>Ask questions about your company documents</p>
+            </div>
+
+            <div class="header-actions">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    AI Online
+                </div>
+
+                <button id="clearButton" class="clear-button">
+                    Clear Chat
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- Chat -->
+        <main class="chat-container">
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="message assistant">
+
+                    <div class="avatar">
+                        AI
+                    </div>
+
+                    <div class="message-content">
+
+                        <div class="message-name">
+                            AI Assistant
+                        </div>
+
+                        <div class="message-text">
+                            Hello! 👋<br><br>
+                            I'm your AI Document Assistant.
+                            Ask me anything about the company documents.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Input -->
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask a question about the company documents..."
+                    autocomplete="off"
+                >
+
+                <button id="askButton">
+                    Ask AI
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
