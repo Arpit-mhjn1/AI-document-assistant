@@ -4,7 +4,7 @@ An AI-powered document question-answering system built using **Retrieval-Augment
 
 ## 🚀 Live Demo
 
-👉 **Live Website:** https://YOUR-RENDER-URL.onrender.com
+👉 **Live Website:** https://ai-document-assistant-di23.onrender.com/
 ---
 
 ## 📌 Project Overview
