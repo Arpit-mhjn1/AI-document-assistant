@@ -1,54 +1,87 @@
-# AI Document Assistant
+# 🤖 AI Document Assistant
 
-A RAG-based AI assistant that answers questions from company documents.
+An AI-powered document question-answering system built using **Retrieval-Augmented Generation (RAG)**. The application allows users to ask questions about company documents and receive relevant, context-based answers.
 
-🚀 **Live Demo:** https://your-render-url.onrender.com
+## 🚀 Live Demo
 
-## Features
+👉 **Live Website:** https://YOUR-RENDER-URL.onrender.com
 
-- PDF and TXT document loading
-- Text chunking
-- Sentence Transformer embeddings
-- ChromaDB vector database
-- Retrieval-Augmented Generation (RAG)
-- Ollama with Llama 3.2
-- FastAPI backend
-- HTML/CSS/JavaScript frontend
-- Docker containerization
-- Swagger API documentation
+👉 **API Documentation:** https://YOUR-RENDER-URL.onrender.com/docs
 
-## Architecture
+---
 
-User
-↓
-Frontend
-↓
-FastAPI
-↓
-Retriever
-↓
-ChromaDB
-↓
-Relevant document chunks
-↓
-Ollama / Llama 3.2
-↓
-Answer + Sources
+## 📌 Project Overview
 
-## Technologies
+The **AI Document Assistant** is designed to help employees quickly find information from company policies and documents.
 
-- Python
-- FastAPI
-- ChromaDB
-- Sentence Transformers
-- Ollama
-- Llama 3.2
-- Docker
-- HTML
-- CSS
-- JavaScript
+Instead of manually searching through documents, users can simply ask questions in natural language.
 
-## Run locally with Docker
+For example:
 
-```bash
-docker compose up --build
+> "How many paid leave days do employees receive?"
+
+The system searches the relevant company documents and generates an answer using the retrieved information.
+
+---
+
+## ✨ Features
+
+- 📄 Ask questions about company documents
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🧠 Semantic search using embeddings
+- 🗃️ ChromaDB vector database
+- 🤖 LLM-powered answer generation using Groq
+- ⚡ FastAPI backend
+- 🌐 Web-based frontend
+- 🐳 Dockerized application
+- ☁️ Deployed on Render
+- 📚 Automatic document indexing
+- 🔐 API key managed using environment variables
+
+---
+
+## 🏗️ Architecture
+
+```text
+                    ┌─────────────────────┐
+                    │      User           │
+                    │  Ask a Question     │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │     Frontend        │
+                    │    HTML / CSS / JS  │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │      FastAPI        │
+                    │      Backend        │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │    RAG Retriever    │
+                    │  Semantic Search    │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │      ChromaDB       │
+                    │   Vector Database   │
+                    └──────────┬──────────┘
+                               │
+                         Relevant Chunks
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │      Groq LLM       │
+                    │  Generate Answer    │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Final Answer      │
+                    │      to User        │
+                    └─────────────────────┘
