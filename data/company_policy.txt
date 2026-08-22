@@ -1,0 +1,13 @@
+Company: TechNova Solutions
+
+Working Hours:
+Employees work from Monday to Friday, 9:00 AM to 6:00 PM.
+
+Leave Policy:
+Employees receive 18 paid leave days per year.
+
+Work From Home:
+Employees can request up to 2 work-from-home days per week with manager approval.
+
+Support:
+For technical issues, employees should contact the IT support team.
