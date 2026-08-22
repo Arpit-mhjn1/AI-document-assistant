@@ -2,6 +2,8 @@
 
 A RAG-based AI assistant that answers questions from company documents.
 
+🚀 **Live Demo:** https://your-render-url.onrender.com
+
 ## Features
 
 - PDF and TXT document loading
