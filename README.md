@@ -82,3 +82,33 @@ The system searches the relevant company documents and generates an answer using
                     │   Final Answer      │
                     │      to User        │
                     └─────────────────────┘
+
+👨‍💻 Author
+
+Mannat Sharma
+
+B.Tech Computer Engineering Student
+
+Interested in:
+
+Artificial Intelligence
+Generative AI
+Data Analytics
+Python
+Machine Learning
+Problem Solving
+Connect with me
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/mannat-sharma2027
+
+🔗 GitHub:
+https://github.com/mannats2027-png
+
+⭐ Support
+
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
+
+📜 License
+
+This project is created for educational and portfolio purposes.
