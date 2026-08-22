@@ -1,14 +1,11 @@
 import os
-import ollama
+from dotenv import load_dotenv
+from groq import Groq
 
+load_dotenv()
 
-# Ollama is running on the Windows host,
-# while this application is running inside Docker.
-ollama_client = ollama.Client(
-    host=os.getenv(
-        "OLLAMA_HOST",
-        "http://host.docker.internal:11434"
-    )
+client = Groq(
+    api_key=os.getenv("GROQ_API_KEY")
 )
 
 
@@ -31,14 +28,15 @@ Question:
 Answer:
 """
 
-    response = ollama_client.chat(
-        model="llama3.2",
+    response = client.chat.completions.create(
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "user",
                 "content": prompt
             }
-        ]
+        ],
+        temperature=0
     )
 
-    return response["message"]["content"]
+    return response.choices[0].message.content
